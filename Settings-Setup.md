@@ -1,3 +1,5 @@
+Steps below are required for proper setup.
+
 ### 1. In the admin, configure Avatax Settings & test connection.
 
 ![image](https://cloud.githubusercontent.com/assets/6445334/17342510/aff7dad4-58c7-11e6-9b46-87feeef5ca4d.png)
@@ -35,3 +37,12 @@ Avalara will provide you with a list of tax codes where you can create a tax cat
 * Calculator should be Avalara Transaction Calculator
 
 ![image](https://cloud.githubusercontent.com/assets/6445334/17343023/bf47535a-58c9-11e6-853e-a8195f9e6ab4.png)
+
+
+If any of your client's require an avalara entity use code, please seed the use codes provided. The list is under Avalara Entity Use Code Settings.
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17343280/d0caf32e-58ca-11e6-82bb-351e79faae0f.png)
+
+And you can assign the user their entity use code or input their exemption number.
+
+![image](https://cloud.githubusercontent.com/assets/6445334/17343303/f07f8446-58ca-11e6-885d-ebe8adf3cea3.png)
