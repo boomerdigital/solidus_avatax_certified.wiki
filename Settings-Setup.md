@@ -13,7 +13,8 @@
 
 ### 2. Tax Categories
 Avalara will provide you with a list of tax codes where you can create a tax category for each one your store uses.
-**Shipping Tax Category and Tax Rate always need to be present and assigned to shipping methods**
+
+**Note:** Shipping Tax Category and Tax Rate always need to be present and assigned to shipping methods
 
 ![image](https://cloud.githubusercontent.com/assets/6445334/17342838/0c695710-58c9-11e6-914c-d09ce2a36a11.png)
 
