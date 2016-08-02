@@ -37,7 +37,7 @@ bundle exec rake solidus_avatax_certified:load_use_codes
 Environment Variables
 ---------------------
 Some preferences only change between environments, so we gave the ability to either set these in the .env file or set them in the admin Avatax Settings panel.
-**Note: ** If you set these preferences through .env, the user will not be able to update or adjust them in the admin panel.
+**Note:** If you set these preferences through .env, the user will not be able to update or adjust them in the admin panel.
 
 ```shell
 AVATAX_COMPANY_CODE =
