@@ -1,4 +1,5 @@
-1. In the admin, configure Avatax Settings & test connection.
+### 1. In the admin, configure Avatax Settings & test connection.
+
 ![image](https://cloud.githubusercontent.com/assets/6445334/17342510/aff7dad4-58c7-11e6-9b46-87feeef5ca4d.png)
 
 * Enable Avatax Logging: Allows logging to document the tax calculation flow
@@ -10,20 +11,22 @@
 * Enable Avatax Document Committing: Toggle creating a permanent and finalized document on Avalara.
 
 
-2. Tax Categories
-Avalara will provide you with a list of tax codes where you can create a tax category for each one your store uses. **Shipping Tax Category and Tax Rate always need to be present and assigned to shipping methods**
+### 2. Tax Categories
+Avalara will provide you with a list of tax codes where you can create a tax category for each one your store uses.
+**Shipping Tax Category and Tax Rate always need to be present and assigned to shipping methods**
+
 ![image](https://cloud.githubusercontent.com/assets/6445334/17342838/0c695710-58c9-11e6-914c-d09ce2a36a11.png)
 
 
-3. Assign Shipping Method Shipping Tax Category
+### 3. Assign Shipping Method Shipping Tax Category
 ![image](https://cloud.githubusercontent.com/assets/6445334/17342910/4a33ff82-58c9-11e6-93be-7d4298b6c92a.png)
 
 
-4. Assign Products their Tax Categories
+### 4. Assign Products their Tax Categories
 ![image](https://cloud.githubusercontent.com/assets/6445334/17342979/8ac602de-58c9-11e6-9007-0a60702cffd6.png)
 
 
-5. Create Tax Rate for EACH tax category
+### 5. Create Tax Rate for EACH tax category
 ![image](https://cloud.githubusercontent.com/assets/6445334/17342804/d4b9bbde-58c8-11e6-80ca-2dad6b21ff9f.png)
 
 
