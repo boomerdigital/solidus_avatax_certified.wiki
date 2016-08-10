@@ -4,13 +4,13 @@ Steps below are required for proper setup.
 
 ![image](https://cloud.githubusercontent.com/assets/6445334/17342510/aff7dad4-58c7-11e6-9b46-87feeef5ca4d.png)
 
-* Enable Avatax Logging: Allows logging to document the tax calculation flow
-* Enable Avatax Log to STDOUT: Different form of logging, helpful for heroku users.
-* Enable Avatax Address Validation: Toggle address validation on ship address.
-* Refuse Checkout if Address Validation Fails: If address validation fails, will prevent user from continuing checkout.
-* Avatax Address Validation Countries: Countries where address validation will be enabled, unless enable avatax address validation is false.
-* Enable Avatax Tax Calculation: Toggle hitting the api to receive tax calculations.
-* Enable Avatax Document Committing: Toggle creating a permanent and finalized document on Avalara.
+* **Enable Avatax Logging**: Allows logging to document the tax calculation flow
+* **Enable Avatax Log to STDOUT**: Different form of logging, helpful for heroku users.
+* **Enable Avatax Address Validation**: Toggle address validation on ship address.
+* **Refuse Checkout if Address Validation Fails**: If address validation fails, will prevent user from continuing checkout.
+* **Avatax Address Validation Countries**: Countries where address validation will be enabled, unless enable avatax address validation is false.
+* **Enable Avatax Tax Calculation**: Toggle hitting the api to receive tax calculations.
+* **Enable Avatax Document Committing**: Toggle creating a permanent and finalized document on Avalara.
 
 
 ### 2. Tax Categories
