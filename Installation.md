@@ -1,5 +1,5 @@
 ```ruby
-gem 'solidus_avatax_certified', github: 'boomerdigital/solidus_avatax_certified'
+gem 'solidus_avatax_certified', github: 'boomerdigital/solidus_avatax_certified', branch: 'your_solidus_version'
 ```
 ```shell
 bundle install
