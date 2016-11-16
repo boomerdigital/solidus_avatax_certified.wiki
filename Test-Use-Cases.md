@@ -7,6 +7,7 @@
 - With Whole Order Adjustment Promo
 - With Line Item Adjustment Promo
 - As Exempted User
+- Order with multiple shipments
 
 ### VAT Transactions
 1. Seller in EU country; Buyer in same EU country.
