@@ -49,6 +49,7 @@ gin country zero rate is returned.
 ## Returns with Reimbursement
 - One Item
 - Multiple Items with Multiple Quantities
+- Order that had a promo & one of the above
 
 ## Refund (On payments page)
 - Refund Full Amount
