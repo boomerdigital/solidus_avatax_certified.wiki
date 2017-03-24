@@ -47,4 +47,4 @@ AVATAX_ACCOUNT =
 AVATAX_LICENSE_KEY =
 ```
 
-[Continue to Setup Requirements](https://github.com/boomerdigital/solidus_avatax_certified/wiki/Setup)
+[Continue to Setup Requirements](https://github.com/boomerdigital/solidus_avatax_certified/wiki/Setup-Requirements)
