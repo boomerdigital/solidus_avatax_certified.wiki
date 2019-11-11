@@ -36,6 +36,7 @@ Avalara will provide you with a list of tax codes where you can create a tax cat
 
 * Rate should be set to 0.0
 * Calculator should be Avalara Transaction Calculator
+* Enable Included in Price for VAT/GST
 
 ![image](https://cloud.githubusercontent.com/assets/6445334/17343023/bf47535a-58c9-11e6-853e-a8195f9e6ab4.png)
 
